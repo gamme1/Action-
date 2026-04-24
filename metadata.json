@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Action - Self Improvement App",
+  "description": "A comprehensive self-improvement mobile app UI with task planning, journaling, AI coach, mind games, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
